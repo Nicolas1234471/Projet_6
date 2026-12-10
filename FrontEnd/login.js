@@ -42,7 +42,7 @@ async function loginConnect() {
                 identifiantIncorrect.style.display = 'inline';
             }
         } catch (e) {
-            console.error('Erreur lors de la tentative de connection :', error);
+            console.error('Erreur lors de la tentative de connexion :', error);
         }
     });
 }
